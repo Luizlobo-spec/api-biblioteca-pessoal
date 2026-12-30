@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
@@ -6,6 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <InvariantGlobalization>true</InvariantGlobalization>
     <RootNamespace>API_de_biblioteca_pessoal</RootNamespace>
+    <UserSecretsId>d8ae8795-e3c8-4abf-a715-f8f72baebe27</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>

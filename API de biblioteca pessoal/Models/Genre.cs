@@ -2,7 +2,7 @@
 {
     public class Genre
     {
-        public int? GenreId {get;set;}
+        public int GenreId {get;set;}
         public String? NameGenre { get; set; }
 
         public ICollection<Book>? Books { get; set; }
